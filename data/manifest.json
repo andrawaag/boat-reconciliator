@@ -5,45 +5,45 @@
       "aspect": "vessel",
       "iri": "http://www.wikidata.org/entity/Q25173",
       "file": "data/vessel/wikidata_Q25173.nq.gz",
-      "quads": 728,
-      "bytes": 10735,
-      "generated": "2026-11-23T04:25:40.978Z",
+      "quads": 705,
+      "bytes": 10375,
+      "generated": "2026-11-30T04:26:04.500Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "vessel neighbourhood",
           "quads": 493,
-          "ms": 1610
+          "ms": 1751
         },
         {
           "source": "wikidata",
           "what": "statements (live) and sister ships",
           "quads": 186,
-          "ms": 7427
+          "ms": 6890
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 78,
-          "ms": 356
+          "ms": 415
         },
         {
           "source": "noaa",
           "what": "charted wrecks by name and position",
           "quads": 0,
-          "ms": 476
+          "ms": 505
         },
         {
           "source": "osm",
           "what": "features tagged with this item",
-          "quads": 18,
-          "ms": 40002
+          "error": "HTTP 502 for overpass-api.de",
+          "ms": 723
         },
         {
           "source": "reconcile",
           "what": "checks across Wikidata, Commons, OpenStreetMap and NOAA",
-          "quads": 20,
+          "quads": 15,
           "ms": 0
         }
       ]
@@ -53,46 +53,46 @@
       "aspect": "vessel",
       "iri": "http://www.wikidata.org/entity/Q171255",
       "file": "data/vessel/wikidata_Q171255.nq.gz",
-      "quads": 410,
-      "bytes": 5347,
-      "generated": "2026-11-23T04:25:43.135Z",
+      "quads": 428,
+      "bytes": 5610,
+      "generated": "2026-11-30T04:26:37.761Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "vessel neighbourhood",
           "quads": 147,
-          "ms": 1056
+          "ms": 872
         },
         {
           "source": "wikidata",
           "what": "statements (live) and sister ships",
           "quads": 175,
-          "ms": 750
-        },
-        {
-          "source": "osm",
-          "what": "features tagged with this item",
-          "error": "HTTP 502 for overpass-api.de",
-          "ms": 231
-        },
-        {
-          "source": "noaa",
-          "what": "charted wrecks by name and position",
-          "quads": 0,
-          "ms": 274
+          "ms": 762
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 78,
-          "ms": 344
+          "ms": 204
+        },
+        {
+          "source": "noaa",
+          "what": "charted wrecks by name and position",
+          "quads": 0,
+          "ms": 240
+        },
+        {
+          "source": "osm",
+          "what": "features tagged with this item",
+          "quads": 6,
+          "ms": 31618
         },
         {
           "source": "reconcile",
           "what": "checks across Wikidata, Commons, OpenStreetMap and NOAA",
-          "quads": 15,
-          "ms": 0
+          "quads": 27,
+          "ms": 1
         }
       ]
     },
@@ -103,38 +103,38 @@
       "file": "data/vessel/imo_9811000.nq.gz",
       "quads": 173,
       "bytes": 2604,
-      "generated": "2026-11-23T04:26:17.139Z",
+      "generated": "2026-11-30T04:27:30.958Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "vessel neighbourhood",
           "quads": 50,
-          "ms": 633
+          "ms": 1494
         },
         {
           "source": "wikidata",
           "what": "statements (live) and sister ships",
           "quads": 91,
-          "ms": 3983
+          "ms": 15559
         },
         {
           "source": "noaa",
           "what": "charted wrecks by name and position",
           "quads": 0,
-          "ms": 179
+          "ms": 192
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 21,
-          "ms": 13406
+          "ms": 5353
         },
         {
           "source": "osm",
           "what": "features tagged with this item",
           "quads": 0,
-          "ms": 29259
+          "ms": 35354
         },
         {
           "source": "reconcile",
@@ -149,28 +149,28 @@
       "aspect": "class",
       "iri": "http://www.wikidata.org/entity/Q767166",
       "file": "data/class/wikidata_Q767166.nq.gz",
-      "quads": 97,
-      "bytes": 2043,
-      "generated": "2026-11-23T04:26:25.465Z",
+      "quads": 138,
+      "bytes": 2440,
+      "generated": "2026-11-30T04:27:42.463Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "class neighbourhood",
           "quads": 8,
-          "ms": 926
+          "ms": 1417
         },
         {
           "source": "wikidata",
           "what": "ships of this class",
-          "quads": 26,
-          "ms": 7120
+          "quads": 121,
+          "ms": 9854
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 63,
-          "ms": 277
+          "ms": 230
         }
       ]
     },
@@ -179,28 +179,28 @@
       "aspect": "shipyard",
       "iri": "http://www.wikidata.org/entity/Q848977",
       "file": "data/shipyard/wikidata_Q848977.nq.gz",
-      "quads": 3429,
-      "bytes": 26214,
-      "generated": "2026-11-23T04:27:06.563Z",
+      "quads": 3441,
+      "bytes": 26312,
+      "generated": "2026-11-30T04:28:10.278Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "shipyard neighbourhood",
           "quads": 106,
-          "ms": 1135
+          "ms": 1149
         },
         {
           "source": "wikidata",
           "what": "ships built here",
-          "quads": 5546,
-          "ms": 39575
+          "quads": 5562,
+          "ms": 26390
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 78,
-          "ms": 347
+          "ms": 238
         }
       ]
     },
@@ -211,26 +211,26 @@
       "file": "data/operator/wikidata_Q1624735.nq.gz",
       "quads": 558,
       "bytes": 6769,
-      "generated": "2026-11-23T04:27:13.645Z",
+      "generated": "2026-11-30T04:28:19.220Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "operator neighbourhood",
           "quads": 111,
-          "ms": 695
+          "ms": 765
         },
         {
           "source": "wikidata",
           "what": "ships operated or owned",
           "quads": 799,
-          "ms": 6055
+          "ms": 7931
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 72,
-          "ms": 321
+          "ms": 235
         }
       ]
     }
@@ -240,5 +240,5 @@
     "mmsi:353136000": "imo:9811000",
     "imo:5375992": "wikidata:Q1624735"
   },
-  "generated": "2026-11-23T04:27:13.645Z"
+  "generated": "2026-11-30T04:28:19.223Z"
 }
