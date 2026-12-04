@@ -4,6 +4,8 @@
 
 Site: https://andrawaag.github.io/boat-reconciliator/
 
+A version of this README in Simplified Technical English: [READMESTE.md](READMESTE.md).
+
 ## What it does
 
 - **Vessel pages.** Search a ship by name, or paste an IMO number (`IMO 9811000`), an MMSI (`MMSI 353136000`) or a Wikidata QID. Any item that is an instance of a subclass of watercraft (Q1229765) gets a vessel page. Its statements are read live from Wikidata's API, so qualifiers and ranks are exact and edits show at once:
@@ -26,13 +28,13 @@ Site: https://andrawaag.github.io/boat-reconciliator/
   - the Commons category (P373) from the item's Commons sitelink;
   - the OSM node, way or relation ID (P11693, P10689, P402) of a feature tagged with the item;
   - an image (P18) picked from the Commons photos;
+  - for a wreck without a position, the position of the one NOAA record with its name (P625), citing the Office of Coast Survey (Q5138211). It is offered unticked: check that it is the same ship first.
   - the IMO number (P458) from the ship's Commons `IMO 1234567` category (the item's own category or the one it sits in), when the item has none, the check digit is right and no other item holds it. It cites the category (imported from Wikimedia Commons, P143; Wikimedia import URL, P4656);
   - the Commons sitelink from the item's Commons category (P373), when the category is not linked to an item yet;
   - **deprecation** of an IMO number whose check digit fails, or an MMSI that isn't nine digits, with reason for deprecated rank “incorrect value” (Q41755623). QuickStatements can't change ranks, so this opens Wikidata's API sandbox with the edit, as on the template's term pages. Unticked by default;
   - a **review** list of what was found but not proposed: a Commons IMO category whose number is already on another item, or a Commons category that is the sitelink of another, non-category item (both usually mean a duplicate item for the same hull).
   
   These last four are the template's Improve Wikidata panel adapted to ships, switched by `wikidataFixes`.
-  - for a wreck without a position, the position of the one NOAA record with its name (P625), citing the Office of Coast Survey (Q5138211). It is offered unticked: check that it is the same ship first.
   
   The item is read live first, so done edits drop out. Coordinates are never copied from OpenStreetMap: its licence (ODbL) is not compatible with Wikidata's CC0. NOAA's data is US government work, in the public domain.
 - **Class, shipbuilder and fleet pages.** A ship class (Q559026, or anything ships name in P289) lists its ships, ships per year, builders and flags. A shipbuilder (named in ships' manufacturer, P176) lists the ships it built, per year, with their types and classes. A shipping line, navy or other owner (operator P137 or owner P127 of watercraft) lists its fleet, past and present, by year built, type and builder.
