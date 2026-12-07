@@ -5,40 +5,88 @@
       "aspect": "vessel",
       "iri": "http://www.wikidata.org/entity/Q25173",
       "file": "data/vessel/wikidata_Q25173.nq.gz",
-      "quads": 705,
-      "bytes": 10375,
-      "generated": "2026-11-30T04:26:04.500Z",
+      "quads": 731,
+      "bytes": 10749,
+      "generated": "2026-12-07T04:25:56.501Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "vessel neighbourhood",
           "quads": 493,
-          "ms": 1751
+          "ms": 1483
         },
         {
           "source": "wikidata",
           "what": "statements (live) and sister ships",
-          "quads": 186,
-          "ms": 6890
+          "quads": 202,
+          "ms": 3222
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 78,
-          "ms": 415
+          "ms": 312
         },
         {
           "source": "noaa",
           "what": "charted wrecks by name and position",
           "quads": 0,
-          "ms": 505
+          "ms": 548
+        },
+        {
+          "source": "osm",
+          "what": "features tagged with this item",
+          "quads": 18,
+          "ms": 45753
+        },
+        {
+          "source": "reconcile",
+          "what": "checks across Wikidata, Commons, OpenStreetMap and NOAA",
+          "quads": 20,
+          "ms": 1
+        }
+      ]
+    },
+    "wikidata:Q171255": {
+      "name": "Cutty Sark",
+      "aspect": "vessel",
+      "iri": "http://www.wikidata.org/entity/Q171255",
+      "file": "data/vessel/wikidata_Q171255.nq.gz",
+      "quads": 264,
+      "bytes": 3198,
+      "generated": "2026-12-07T04:26:46.820Z",
+      "endpoint": "https://qlever.dev/api/wikidata",
+      "log": [
+        {
+          "source": "wikidata",
+          "what": "vessel neighbourhood",
+          "error": "Invalid SPARQL endpoint response from https://qlever.dev/api/wikidata (HTTP status 429):\n{\n    \"exception\": \"The query was rejected because the queries from auto-b262b365 have used up their budget of 600s of query time per 3600s (see the runtime parameters `client-query-time-long-budget` and `client-query-time-long-window`). Please retry in 523s\",\n    \"query\": \"PREFIX wd: <http://www.wikidata.org/entity/>\\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\\nPREFIX schema: <http://schema.org/>\\n\\nCONSTRUCT { wd:Q171255 rdfs:label ?l ; schema:description ?d ; wdt:P31 ?t ; wdt:P496 ?orcid ; wdt:P356 ?doi ; wdt:P236 ?issn ; wdt:P856 ?web ; wdt:P10283 ?openalex ; wdt:P577 ?date ; wdt:P1476 ?title . }\\nWHERE {\\n  { wd:Q171255 rdfs:label ?l FILTER(LANG(?l) = \\\"en\\\") } UNION { wd:Q171255 schema:description ?d FILTER(LANG(?d) = \\\"en\\\") }\\n  UNION { wd:Q171255 wdt:P31 ?t } UNION { wd:Q171255 wdt:P496 ?orcid } UNION { wd:Q171255 wdt:P356 ?doi }\\n  UNION { wd:Q171255 wdt:P236 ?issn } UNION { wd:Q171255 wdt:P856 ?web } UNION { wd:Q171255 wdt:P10283 ?openalex } UNION { wd:Q171255 wdt:P577 ?date } UNION { wd:Q171255 wdt:P1476 ?title }\\n}\\n\",\n    \"resultsize\": 0,\n    \"status\": \"ERROR\",\n    \"time\": {\n        \"computeResult\": 0,\n        \"total\": 0\n    }\n}",
+          "ms": 24695
+        },
+        {
+          "source": "wikidata",
+          "what": "statements (live) and sister ships",
+          "quads": 175,
+          "ms": 24560
+        },
+        {
+          "source": "commons",
+          "what": "category and images",
+          "quads": 78,
+          "ms": 250
+        },
+        {
+          "source": "noaa",
+          "what": "charted wrecks by name and position",
+          "quads": 0,
+          "ms": 259
         },
         {
           "source": "osm",
           "what": "features tagged with this item",
           "error": "HTTP 502 for overpass-api.de",
-          "ms": 723
+          "ms": 1060
         },
         {
           "source": "reconcile",
@@ -48,99 +96,57 @@
         }
       ]
     },
-    "wikidata:Q171255": {
-      "name": "Cutty Sark",
-      "aspect": "vessel",
-      "iri": "http://www.wikidata.org/entity/Q171255",
-      "file": "data/vessel/wikidata_Q171255.nq.gz",
-      "quads": 428,
-      "bytes": 5610,
-      "generated": "2026-11-30T04:26:37.761Z",
-      "endpoint": "https://qlever.dev/api/wikidata",
-      "log": [
-        {
-          "source": "wikidata",
-          "what": "vessel neighbourhood",
-          "quads": 147,
-          "ms": 872
-        },
-        {
-          "source": "wikidata",
-          "what": "statements (live) and sister ships",
-          "quads": 175,
-          "ms": 762
-        },
-        {
-          "source": "commons",
-          "what": "category and images",
-          "quads": 78,
-          "ms": 204
-        },
-        {
-          "source": "noaa",
-          "what": "charted wrecks by name and position",
-          "quads": 0,
-          "ms": 240
-        },
-        {
-          "source": "osm",
-          "what": "features tagged with this item",
-          "quads": 6,
-          "ms": 31618
-        },
-        {
-          "source": "reconcile",
-          "what": "checks across Wikidata, Commons, OpenStreetMap and NOAA",
-          "quads": 27,
-          "ms": 1
-        }
-      ]
-    },
     "imo:9811000": {
       "name": "Ever Given",
       "aspect": "vessel",
       "iri": "http://www.wikidata.org/entity/Q104378621",
       "file": "data/vessel/imo_9811000.nq.gz",
-      "quads": 173,
-      "bytes": 2604,
-      "generated": "2026-11-30T04:27:30.958Z",
+      "quads": 119,
+      "bytes": 1803,
+      "generated": "2026-12-07T04:29:50.368Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
+          "what": "Q104378621 found by live search (P458 9811000); not yet in the SPARQL copy",
+          "quads": 0,
+          "ms": 0
+        },
+        {
+          "source": "wikidata",
           "what": "vessel neighbourhood",
-          "quads": 50,
-          "ms": 1494
+          "error": "Invalid SPARQL endpoint response from https://qlever.dev/api/wikidata (HTTP status 429):\n{\n    \"exception\": \"The query was rejected because the queries from auto-b262b365 have used up their budget of 600s of query time per 3600s (see the runtime parameters `client-query-time-long-budget` and `client-query-time-long-window`). Please retry in 387s\",\n    \"query\": \"PREFIX wd: <http://www.wikidata.org/entity/>\\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\\nPREFIX schema: <http://schema.org/>\\n\\nCONSTRUCT { wd:Q104378621 rdfs:label ?l ; schema:description ?d ; wdt:P31 ?t ; wdt:P496 ?orcid ; wdt:P356 ?doi ; wdt:P236 ?issn ; wdt:P856 ?web ; wdt:P10283 ?openalex ; wdt:P577 ?date ; wdt:P1476 ?title . }\\nWHERE {\\n  { wd:Q104378621 rdfs:label ?l FILTER(LANG(?l) = \\\"en\\\") } UNION { wd:Q104378621 schema:description ?d FILTER(LANG(?d) = \\\"en\\\") }\\n  UNION { wd:Q104378621 wdt:P31 ?t } UNION { wd:Q104378621 wdt:P496 ?orcid } UNION { wd:Q104378621 wdt:P356 ?doi }\\n  UNION { wd:Q104378621 wdt:P236 ?issn } UNION { wd:Q104378621 wdt:P856 ?web } UNION { wd:Q104378621 wdt:P10283 ?openalex } UNION { wd:Q104378621 wdt:P577 ?date } UNION { wd:Q104378621 wdt:P1476 ?title }\\n}\\n\",\n    \"resultsize\": 0,\n    \"status\": \"ERROR\",\n    \"time\": {\n        \"computeResult\": 0,\n        \"total\": 0\n    }\n}",
+          "ms": 29076
         },
         {
           "source": "wikidata",
           "what": "statements (live) and sister ships",
-          "quads": 91,
-          "ms": 15559
+          "quads": 78,
+          "ms": 71939
         },
         {
           "source": "noaa",
           "what": "charted wrecks by name and position",
           "quads": 0,
-          "ms": 192
+          "ms": 206
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 21,
-          "ms": 5353
+          "ms": 350
         },
         {
           "source": "osm",
           "what": "features tagged with this item",
-          "quads": 0,
-          "ms": 35354
+          "error": "HTTP 502 for overpass-api.de",
+          "ms": 947
         },
         {
           "source": "reconcile",
           "what": "checks across Wikidata, Commons, OpenStreetMap and NOAA",
-          "quads": 25,
-          "ms": 1
+          "quads": 20,
+          "ms": 0
         }
       ]
     },
@@ -149,28 +155,28 @@
       "aspect": "class",
       "iri": "http://www.wikidata.org/entity/Q767166",
       "file": "data/class/wikidata_Q767166.nq.gz",
-      "quads": 138,
-      "bytes": 2440,
-      "generated": "2026-11-30T04:27:42.463Z",
+      "quads": 89,
+      "bytes": 1918,
+      "generated": "2026-12-07T04:31:02.908Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "class neighbourhood",
-          "quads": 8,
-          "ms": 1417
+          "error": "Invalid SPARQL endpoint response from https://qlever.dev/api/wikidata (HTTP status 429):\n{\n    \"exception\": \"The query was rejected because the queries from auto-b262b365 have used up their budget of 600s of query time per 3600s (see the runtime parameters `client-query-time-long-budget` and `client-query-time-long-window`). Please retry in 266s\",\n    \"query\": \"PREFIX wd: <http://www.wikidata.org/entity/>\\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\\nPREFIX schema: <http://schema.org/>\\n\\nCONSTRUCT { wd:Q767166 rdfs:label ?l ; schema:description ?d ; wdt:P31 ?t ; wdt:P496 ?orcid ; wdt:P356 ?doi ; wdt:P236 ?issn ; wdt:P856 ?web ; wdt:P10283 ?openalex ; wdt:P577 ?date ; wdt:P1476 ?title . }\\nWHERE {\\n  { wd:Q767166 rdfs:label ?l FILTER(LANG(?l) = \\\"en\\\") } UNION { wd:Q767166 schema:description ?d FILTER(LANG(?d) = \\\"en\\\") }\\n  UNION { wd:Q767166 wdt:P31 ?t } UNION { wd:Q767166 wdt:P496 ?orcid } UNION { wd:Q767166 wdt:P356 ?doi }\\n  UNION { wd:Q767166 wdt:P236 ?issn } UNION { wd:Q767166 wdt:P856 ?web } UNION { wd:Q767166 wdt:P10283 ?openalex } UNION { wd:Q767166 wdt:P577 ?date } UNION { wd:Q767166 wdt:P1476 ?title }\\n}\\n\",\n    \"resultsize\": 0,\n    \"status\": \"ERROR\",\n    \"time\": {\n        \"computeResult\": 0,\n        \"total\": 0\n    }\n}",
+          "ms": 48242
         },
         {
           "source": "wikidata",
           "what": "ships of this class",
-          "quads": 121,
-          "ms": 9854
+          "quads": 26,
+          "ms": 24063
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 63,
-          "ms": 230
+          "ms": 233
         }
       ]
     },
@@ -179,28 +185,28 @@
       "aspect": "shipyard",
       "iri": "http://www.wikidata.org/entity/Q848977",
       "file": "data/shipyard/wikidata_Q848977.nq.gz",
-      "quads": 3441,
-      "bytes": 26312,
-      "generated": "2026-11-30T04:28:10.278Z",
+      "quads": 96,
+      "bytes": 1962,
+      "generated": "2026-12-07T04:33:07.540Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "shipyard neighbourhood",
-          "quads": 106,
-          "ms": 1149
+          "error": "Invalid SPARQL endpoint response from https://qlever.dev/api/wikidata (HTTP status 429):\n{\n    \"exception\": \"The query was rejected because the queries from auto-b262b365 have used up their budget of 600s of query time per 3600s (see the runtime parameters `client-query-time-long-budget` and `client-query-time-long-window`). Please retry in 142s\",\n    \"query\": \"PREFIX wd: <http://www.wikidata.org/entity/>\\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\\nPREFIX schema: <http://schema.org/>\\n\\nCONSTRUCT { ?work wdt:P921 wd:Q848977 ; rdfs:label ?l ; wdt:P1476 ?t ; wdt:P577 ?d ; wdt:P356 ?doi ; wdt:P1433 ?v ; wdt:P921 ?topic . }\\nWHERE {\\n  ?work wdt:P921 wd:Q848977 .\\n  { ?work rdfs:label ?l FILTER(LANG(?l) = \\\"en\\\") } UNION { ?work wdt:P1476 ?t } UNION { ?work wdt:P577 ?d } UNION { ?work wdt:P356 ?doi }\\n  UNION { ?work wdt:P1433 ?v } UNION { ?work wdt:P921 ?topic }\\n}\\n\",\n    \"resultsize\": 0,\n    \"status\": \"ERROR\",\n    \"time\": {\n        \"computeResult\": 0,\n        \"total\": 0\n    }\n}",
+          "ms": 99958
         },
         {
           "source": "wikidata",
           "what": "ships built here",
-          "quads": 5562,
-          "ms": 26390
+          "quads": 18,
+          "ms": 24402
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 78,
-          "ms": 238
+          "ms": 270
         }
       ]
     },
@@ -209,28 +215,28 @@
       "aspect": "operator",
       "iri": "http://www.wikidata.org/entity/Q1624735",
       "file": "data/operator/wikidata_Q1624735.nq.gz",
-      "quads": 558,
-      "bytes": 6769,
-      "generated": "2026-11-30T04:28:19.220Z",
+      "quads": 447,
+      "bytes": 5179,
+      "generated": "2026-12-07T04:35:15.868Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "operator neighbourhood",
-          "quads": 111,
-          "ms": 765
+          "error": "Invalid SPARQL endpoint response from https://qlever.dev/api/wikidata (HTTP status 429):\n{\n    \"exception\": \"The query was rejected because the queries from auto-b262b365 have used up their budget of 600s of query time per 3600s (see the runtime parameters `client-query-time-long-budget` and `client-query-time-long-window`). Please retry in 16s\",\n    \"query\": \"PREFIX wd: <http://www.wikidata.org/entity/>\\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\\nPREFIX schema: <http://schema.org/>\\n\\nCONSTRUCT { wd:Q1624735 rdfs:label ?l ; schema:description ?d ; wdt:P31 ?t ; wdt:P496 ?orcid ; wdt:P356 ?doi ; wdt:P236 ?issn ; wdt:P856 ?web ; wdt:P10283 ?openalex ; wdt:P577 ?date ; wdt:P1476 ?title . }\\nWHERE {\\n  { wd:Q1624735 rdfs:label ?l FILTER(LANG(?l) = \\\"en\\\") } UNION { wd:Q1624735 schema:description ?d FILTER(LANG(?d) = \\\"en\\\") }\\n  UNION { wd:Q1624735 wdt:P31 ?t } UNION { wd:Q1624735 wdt:P496 ?orcid } UNION { wd:Q1624735 wdt:P356 ?doi }\\n  UNION { wd:Q1624735 wdt:P236 ?issn } UNION { wd:Q1624735 wdt:P856 ?web } UNION { wd:Q1624735 wdt:P10283 ?openalex } UNION { wd:Q1624735 wdt:P577 ?date } UNION { wd:Q1624735 wdt:P1476 ?title }\\n}\\n\",\n    \"resultsize\": 0,\n    \"status\": \"ERROR\",\n    \"time\": {\n        \"computeResult\": 0,\n        \"total\": 0\n    }\n}",
+          "ms": 101382
         },
         {
           "source": "wikidata",
           "what": "ships operated or owned",
           "quads": 799,
-          "ms": 7931
+          "ms": 26702
         },
         {
           "source": "commons",
           "what": "category and images",
           "quads": 72,
-          "ms": 235
+          "ms": 240
         }
       ]
     }
@@ -240,5 +246,5 @@
     "mmsi:353136000": "imo:9811000",
     "imo:5375992": "wikidata:Q1624735"
   },
-  "generated": "2026-11-30T04:28:19.223Z"
+  "generated": "2026-12-07T04:35:15.869Z"
 }
